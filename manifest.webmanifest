@@ -1,0 +1,10 @@
+{
+  "name": "Xsims Social Life",
+  "short_name": "Xsims",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090812",
+  "theme_color": "#090812"
+}
